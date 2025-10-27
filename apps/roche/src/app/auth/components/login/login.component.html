@@ -1,0 +1,20 @@
+<div class="login-container">
+  <div class="login-card">
+    <h1>Welcome to Roche</h1>
+    <p class="subtitle">Sign in with your Google account to continue</p>
+
+    <div class="google-button-container">
+      <div #googleButton></div>
+    </div>
+
+    @if (errorMessage) {
+    <div class="error-message">
+      {{ errorMessage }}
+    </div>
+    } @if (isLoading) {
+    <div class="loading-spinner">
+      <div class="spinner"></div>
+    </div>
+    }
+  </div>
+</div>
