@@ -77,7 +77,7 @@ describe('LoginComponent', () => {
     });
 
     it('should not call renderGoogleButton when googleButton is not defined', () => {
-      component.googleButton = undefined as any;
+      delete (component as { googleButton?: ElementRef }).googleButton;
 
       component.ngAfterViewInit();
 
